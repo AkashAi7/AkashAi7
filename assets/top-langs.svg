@@ -19,44 +19,44 @@
   <clipPath id="clipbar"><rect x="22" y="46" width="406" height="10" rx="5"/></clipPath>
   <g clip-path="url(#clipbar)">
     <rect x="22" y="46" width="406" height="10" rx="5" fill="#21262D"/>
-    <rect class="bar" style="animation-delay:0.15s" x="22.0" y="46" width="146.2" height="10" fill="#3178c6"/>
-    <rect class="bar" style="animation-delay:0.21s" x="168.2" y="46" width="67.4" height="10" fill="#e34c26"/>
-    <rect class="bar" style="animation-delay:0.27s" x="235.6" y="46" width="56.4" height="10" fill="#f1e05a"/>
-    <rect class="bar" style="animation-delay:0.33s" x="292.0" y="46" width="44.5" height="10" fill="#663399"/>
-    <rect class="bar" style="animation-delay:0.39s" x="336.5" y="46" width="33.9" height="10" fill="#3572A5"/>
-    <rect class="bar" style="animation-delay:0.45s" x="370.3" y="46" width="23.8" height="10" fill="#012456"/>
-    <rect class="bar" style="animation-delay:0.51s" x="394.2" y="46" width="18.4" height="10" fill="#4F5D95"/>
-    <rect class="bar" style="animation-delay:0.57s" x="412.6" y="46" width="15.4" height="10" fill="#00ADD8"/>
+    <rect class="bar" style="animation-delay:0.15s" x="22.0" y="46" width="149.2" height="10" fill="#3178c6"/>
+    <rect class="bar" style="animation-delay:0.21s" x="171.2" y="46" width="66.6" height="10" fill="#e34c26"/>
+    <rect class="bar" style="animation-delay:0.27s" x="237.9" y="46" width="55.7" height="10" fill="#f1e05a"/>
+    <rect class="bar" style="animation-delay:0.33s" x="293.6" y="46" width="44.0" height="10" fill="#663399"/>
+    <rect class="bar" style="animation-delay:0.39s" x="337.6" y="46" width="33.5" height="10" fill="#3572A5"/>
+    <rect class="bar" style="animation-delay:0.45s" x="371.1" y="46" width="23.5" height="10" fill="#012456"/>
+    <rect class="bar" style="animation-delay:0.51s" x="394.6" y="46" width="18.2" height="10" fill="#4F5D95"/>
+    <rect class="bar" style="animation-delay:0.57s" x="412.8" y="46" width="15.2" height="10" fill="#00ADD8"/>
   </g>
   <g class="fade" style="animation-delay:0.25s">
     <circle cx="27" cy="80" r="5.5" fill="#3178c6"/>
     <text x="39" y="84" fill="#C9D1D9" font-size="12">TypeScript</text>
-    <text x="117.0" y="84" fill="#8B949E" font-size="11.5">36.0%</text>
+    <text x="117.0" y="84" fill="#8B949E" font-size="11.5">36.8%</text>
   </g>
   <g class="fade" style="animation-delay:0.30s">
     <circle cx="27" cy="102" r="5.5" fill="#e34c26"/>
     <text x="39" y="106" fill="#C9D1D9" font-size="12">HTML</text>
-    <text x="75.0" y="106" fill="#8B949E" font-size="11.5">16.6%</text>
+    <text x="75.0" y="106" fill="#8B949E" font-size="11.5">16.4%</text>
   </g>
   <g class="fade" style="animation-delay:0.35s">
     <circle cx="27" cy="124" r="5.5" fill="#f1e05a"/>
     <text x="39" y="128" fill="#C9D1D9" font-size="12">JavaScript</text>
-    <text x="117.0" y="128" fill="#8B949E" font-size="11.5">13.9%</text>
+    <text x="117.0" y="128" fill="#8B949E" font-size="11.5">13.7%</text>
   </g>
   <g class="fade" style="animation-delay:0.40s">
     <circle cx="27" cy="146" r="5.5" fill="#663399"/>
     <text x="39" y="150" fill="#C9D1D9" font-size="12">CSS</text>
-    <text x="68.0" y="150" fill="#8B949E" font-size="11.5">11.0%</text>
+    <text x="68.0" y="150" fill="#8B949E" font-size="11.5">10.8%</text>
   </g>
   <g class="fade" style="animation-delay:0.45s">
     <circle cx="230" cy="80" r="5.5" fill="#3572A5"/>
     <text x="242" y="84" fill="#C9D1D9" font-size="12">Python</text>
-    <text x="292.0" y="84" fill="#8B949E" font-size="11.5">8.3%</text>
+    <text x="292.0" y="84" fill="#8B949E" font-size="11.5">8.2%</text>
   </g>
   <g class="fade" style="animation-delay:0.50s">
     <circle cx="230" cy="102" r="5.5" fill="#012456"/>
     <text x="242" y="106" fill="#C9D1D9" font-size="12">PowerShell</text>
-    <text x="320.0" y="106" fill="#8B949E" font-size="11.5">5.9%</text>
+    <text x="320.0" y="106" fill="#8B949E" font-size="11.5">5.8%</text>
   </g>
   <g class="fade" style="animation-delay:0.55s">
     <circle cx="230" cy="124" r="5.5" fill="#4F5D95"/>
@@ -66,6 +66,6 @@
   <g class="fade" style="animation-delay:0.60s">
     <circle cx="230" cy="146" r="5.5" fill="#00ADD8"/>
     <text x="242" y="150" fill="#C9D1D9" font-size="12">Go</text>
-    <text x="264.0" y="150" fill="#8B949E" font-size="11.5">3.8%</text>
+    <text x="264.0" y="150" fill="#8B949E" font-size="11.5">3.7%</text>
   </g>
 </svg>
