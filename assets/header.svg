@@ -1,32 +1,128 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img">
+  <title>Akash Dwivedi — Cloud &amp; AI Solution Engineer</title>
+  <style>
+    @keyframes pan { to { transform: translateX(-500px); } }
+    @keyframes float { to { transform: translateY(-9px); } }
+    @media (prefers-reduced-motion: no-preference) {
+      .stars { animation: pan 160s linear infinite; }
+      .peaks { animation: pan 54s linear infinite; }
+      .rocks { animation: pan 24s linear infinite; }
+      .float { animation: float 4s ease-in-out infinite alternate; }
+      .drift { animation: float 2.8s ease-in-out infinite alternate; }
+    }
+  </style>
   <defs>
-    <linearGradient id="bgrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="55%" stop-color="#161B22"/>
-      <stop offset="100%" stop-color="#0D1117"/>
-    </linearGradient>
-    <clipPath id="bclip"><rect x="0" y="0" width="1000" height="210"/></clipPath>
+    <radialGradient id="sky" cx=".76" cy="1" r=".86">
+      <stop stop-color="#64f6e5"/><stop offset=".28" stop-color="#3263bc"/>
+      <stop offset=".55" stop-color="#202766"/><stop offset="1" stop-color="#080f29"/>
+    </radialGradient>
+    <clipPath id="disc"><circle r="46"/></clipPath>
+    <radialGradient id="shadow" cx=".3" cy=".26" r=".78">
+      <stop stop-color="#fff4c8" stop-opacity=".5"/><stop offset=".5" stop-color="#fff4c8" stop-opacity="0"/>
+      <stop offset=".84" stop-color="#57284d" stop-opacity=".32"/><stop offset="1" stop-color="#0b1644" stop-opacity=".88"/>
+    </radialGradient>
+    <g id="leaf">
+      <path d="M0 0C-3-9-21-20-11-29Q-4-34 0-25Q4-34 11-29C21-20 3-9 0 0Z" fill="#50f1a1"/>
+      <path d="M0 0V-25Q4-34 11-29C21-20 3-9 0 0Z" fill="#0ac991"/>
+    </g>
+    <g id="clover">
+      <path d="M0 0Q16 13 16 35" fill="none" stroke="#50f1a1" stroke-width="4" stroke-linecap="round"/>
+      <use href="#leaf"/><use href="#leaf" transform="rotate(90)"/>
+      <use href="#leaf" transform="rotate(180)"/><use href="#leaf" transform="rotate(270)"/>
+    </g>
+    <path id="spark" d="M0-8L1.5-1.5 7 0 1.5 1.5 0 8-1.5 1.5-7 0-1.5-1.5Z" fill="#e4ffff"/>
+    <pattern id="stars" width="500" height="180" patternUnits="userSpaceOnUse">
+      <path d="M17 36h1m43 97h1m24-112h1m32 71h1m55-40h1m50 94h1m17-57h1m19-66h1m50 45h1m4 53h1m68-100h1m22 84h1m45-54h1m23 94h1" stroke="#afcaff" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+      <circle cx="155" cy="128" r="1.6" fill="#c2fff6"/><circle cx="365" cy="88" r="1.8" fill="#fff"/>
+      <use href="#spark" transform="translate(45 77) scale(.55)"/><use href="#spark" x="295" y="34"/>
+    </pattern>
+    <pattern id="peaks" width="500" height="80" patternUnits="userSpaceOnUse">
+      <path d="M0 43L64 20 89 27 147 5 208 36 241 33 314 52 392 13 432 34 452 27 500 43V80H0Z" fill="#394c9b"/>
+      <path d="M0 43L64 20 40 36ZM89 27L147 5 124 26 130 19 68 44ZM314 52L392 13 364 40 373 29Z" fill="#7eabed"/>
+      <path d="M0 62L110 39 145 49 225 27 318 63 427 40 500 62V80H0Z" fill="#202e6d"/>
+    </pattern>
+    <pattern id="rocks" width="500" height="50" patternUnits="userSpaceOnUse">
+      <path d="M0 22L54 17 86 22 169 6 216 16 245 14 319 34 392 23 402 15 414 16 437 6 500 22V50H0Z" fill="#0a1434"/>
+      <path d="M86 22L169 6 149 14ZM392 23L402 15 414 16 437 6 419 20 410 19Z" fill="#384b90"/>
+    </pattern>
   </defs>
-  <rect width="1000" height="210" fill="url(#bgrad)"/>
-  <g clip-path="url(#bclip)">
-    <g opacity="0.18">
-      <path fill="#58A6FF" d="M-340,130.2 q 85,-20 170,0 q 85,20 170,0 q 85,-20 170,0 q 85,20 170,0 q 85,-20 170,0 q 85,20 170,0 q 85,-20 170,0 q 85,20 170,0 q 85,-20 170,0 q 85,20 170,0 q 85,-20 170,0 q 85,20 170,0 q 85,-20 170,0 q 85,20 170,0 q 85,-20 170,0 q 85,20 170,0 L2340,210 L-340,210 Z">
-        <animateTransform attributeName="transform" type="translate" from="0 0" to="-340 0" dur="13s" repeatCount="indefinite"/>
-      </path>
-    </g>
-    <g opacity="0.3">
-      <path fill="#8957E6" d="M-260,155.4 q 65,-15 130,0 q 65,15 130,0 q 65,-15 130,0 q 65,15 130,0 q 65,-15 130,0 q 65,15 130,0 q 65,-15 130,0 q 65,15 130,0 q 65,-15 130,0 q 65,15 130,0 q 65,-15 130,0 q 65,15 130,0 q 65,-15 130,0 q 65,15 130,0 q 65,-15 130,0 q 65,15 130,0 q 65,-15 130,0 q 65,15 130,0 q 65,-15 130,0 q 65,15 130,0 L2260,210 L-260,210 Z">
-        <animateTransform attributeName="transform" type="translate" from="0 0" to="-260 0" dur="9s" repeatCount="indefinite"/>
-      </path>
-    </g>
-    <g opacity="0.55">
-      <path fill="#58A6FF" d="M-400,180.6 q 100,-11 200,0 q 100,11 200,0 q 100,-11 200,0 q 100,11 200,0 q 100,-11 200,0 q 100,11 200,0 q 100,-11 200,0 q 100,11 200,0 q 100,-11 200,0 q 100,11 200,0 q 100,-11 200,0 q 100,11 200,0 q 100,-11 200,0 q 100,11 200,0 L2400,210 L-400,210 Z">
-        <animateTransform attributeName="transform" type="translate" from="0 0" to="-400 0" dur="17s" repeatCount="indefinite"/>
-      </path>
+  <rect width="1000" height="300" fill="url(#sky)"/>
+  <rect class="stars" width="1500" height="300" fill="url(#stars)"/>
+  <g id="jupiter" transform="translate(920 66) rotate(-14)">
+    <circle cx="-68" cy="4" r="4" fill="#ffd697"/>
+    <circle cx="62" cy="-5" r="2.5" fill="#c2dcff"/>
+    <g clip-path="url(#disc)">
+      <circle r="46" fill="#ffe2b5"/>
+      <path fill="#af7157" d="M-46-50H46V-33Q0-19-46-33ZM-46 28Q0 43 46 28V50H-46Z"/>
+      <path fill="#db945d" d="M-46-30Q-10-19 12-24T46-30V-23Q0-10-46-23ZM-46 19Q0 31 46 19V25Q4 38-46 25Z"/>
+      <path fill="#ba5432" d="M-46-18C-16-10-15-16 3-13S32-12 46-18V-6C15-1 4-6-4-4S-29-3-46-8Z"/>
+      <path fill="#edaa69" d="M-46-14Q-23-6-7-10T17-9Q2-10-3-7T-46-11ZM-46-3Q0 5 46-3V1Q0 10-46 0Z"/>
+      <path fill="#bb613b" d="M-46 5Q-22 13-4 10C12 8 26 12 46 4V15Q30 19 13 17T-8 19Q-26 22-46 15Z"/>
+      <ellipse cx="-14" cy="14" rx="15" ry="8" fill="#ffd299"/>
+      <ellipse cx="-14" cy="14" rx="11" ry="6" fill="#d84726"/>
+      <path d="M-22 14Q-19 9-11 11T-9 16Q-5 12-14 12Z" fill="#ff9960"/>
+      <circle r="46" fill="url(#shadow)"/>
     </g>
   </g>
-  <g>
-    <text x="500" y="88.2" fill="#FFFFFF" font-size="54" font-weight="800" text-anchor="middle" letter-spacing="1">Akash Dwivedi</text>
-    <text x="500" y="122.2" fill="#C9D1D9" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="2.5">CLOUD &amp; AI SOLUTION ENGINEER</text>
+  <g transform="translate(0 220)">
+    <rect class="peaks" width="1500" height="80" fill="url(#peaks)"/>
+  </g>
+  <defs>
+    <linearGradient id="suit" x2=".7" y2="1">
+      <stop stop-color="#defff8"/><stop offset=".45" stop-color="#f5faff"/>
+      <stop offset=".46" stop-color="#c3dbff"/><stop offset="1" stop-color="#7897df"/>
+    </linearGradient>
+    <linearGradient id="visor" x2=".3" y2="1">
+      <stop stop-color="#39e9c1"/><stop offset=".38" stop-color="#12648c"/>
+      <stop offset=".8" stop-color="#121d54"/><stop offset="1" stop-color="#504ac5"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#48ffc0" stop-opacity=".55"/><stop offset="1" stop-color="#09ecaf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g font-family="'Segoe UI', Ubuntu, Arial, sans-serif">
+    <use href="#clover" transform="translate(78 72) rotate(-15) scale(.46)"/>
+    <text x="108" y="79" fill="#72f8ce" font-family="monospace" font-size="19" letter-spacing="2">@AkashAi7</text>
+    <text x="60" y="155" fill="#f5faff" font-size="66" font-weight="800">Akash Dwivedi</text>
+    <text x="64" y="197" fill="#c2dcff" font-size="22" letter-spacing="2">CLOUD &amp; AI SOLUTION ENGINEER</text>
+  </g>
+  <g class="float">
+    <path d="M819 160 C954 242 843 93 1020 140" fill="none" stroke="#93adf8" stroke-width="4"/>
+    <g transform="translate(762 84) rotate(-20) scale(1.08)" stroke="#142451" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="url(#suit)">
+      <rect x="9" y="29" width="43" height="71" rx="10" fill="#7c96dd"/>
+      <path d="M42 42v17m0 9v7" stroke="#b5ceff" stroke-width="5"/>
+      <path d="M-30 84 Q-57 88 -58 104 L-60 135 H-31 L-28 115 L5 107 L15 134 L42 123 L31 88Z"/>
+      <path d="M-59 119l27 2m44 4 26-10" stroke="#405b9f" stroke-width="7"/>
+      <path d="M-60 131h30v15h-44v-6q0-9 14-9Zm74 0 28-11 6 14-38 15q-7-12 4-18Z"/>
+      <path d="M-73 143h42m42 3 35-14" stroke-width="6"/>
+      <path d="M-22 48Q-40 42 -56 49L-78 22L-99 40Q-75 83 -55 79L-24 75Z"/>
+      <path d="M-55 50l-7 14m20-17 2 28M-87 30l19 24" fill="none" stroke="#5374b5" stroke-width="5"/>
+      <path d="M-79 27l-6-17q-4-6-8 0l1 7-17-15q-6-3-7 4l9 12-11-6q-7 0-4 7l13 14 12 6Z"/>
+      <path d="M-97 39l18-14" stroke="#15dcb0" stroke-width="6"/>
+      <path d="M-34 38Q0 30 30 42L33 88Q13 106 -33 91Z"/>
+      <path d="M-32 86Q6 94 30 83" fill="none" stroke-width="7"/>
+      <rect x="-25" y="51" width="35" height="25" rx="5" fill="#314c89"/>
+      <path d="M-18 59H3" stroke="#63ffcb" stroke-width="4"/>
+      <path d="M-18 68h3m6 0h3" stroke="white"/>
+      <path d="M23 45Q38 33 52 57L66 84L43 97L26 76Q13 56 23 45Z"/>
+      <path d="M46 95l2 11q4 6 8 0l1-5 5 8q9 4 11-7l-9-17Z"/>
+      <path d="M41 91l22-12" stroke="#405b9f" stroke-width="7"/>
+      <use href="#clover" transform="translate(37 59) scale(.28)" stroke="none"/>
+      <ellipse cy="38" rx="34" ry="10" fill="#405b9f"/>
+      <circle r="46"/>
+      <rect x="36" y="-10" width="14" height="29" rx="6" fill="#91b6f8"/>
+      <path d="M-43-5Q-42-32-9-32Q25-32 28-7Q31 28-5 30Q-43 30-43-5Z" fill="url(#visor)" stroke-width="5"/>
+      <path d="M-34-9Q-30-22-13-23" fill="none" stroke="#dcfffb" stroke-width="5"/>
+      <path d="M-24 19Q-1 7 20 14Q3 32-24 19Z" fill="#68caff" stroke="none"/>
+      <use href="#spark" transform="translate(8 -10)" stroke="none"/>
+    </g>
+  </g>
+  <g class="drift">
+    <circle cx="634" cy="72" r="85" fill="url(#glow)"/>
+    <use href="#clover" transform="translate(634 72) rotate(-18) scale(1.12)"/>
+    <use href="#spark" x="594" y="88"/><use href="#spark" x="667" y="37"/>
+  </g>
+  <g transform="translate(0 250)">
+    <rect class="rocks" width="1500" height="50" fill="url(#rocks)"/>
   </g>
 </svg>

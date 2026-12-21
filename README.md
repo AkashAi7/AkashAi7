@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Akash Dwivedi — Cloud & AI Solution Engineer" width="100%" />
+<img src="assets/header.svg" alt="Akash Dwivedi — Cloud & AI Solution Engineer. An astronaut reaches for a glowing four-leaf clover near Jupiter." width="100%" />
 
 <a href="https://github.com/AkashAi7">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=3200&pause=900&color=1F6FEB&center=true&vCenter=true&width=760&lines=Cloud+%26+AI+Solution+Engineer+%40+Microsoft;Building+agentic+developer+tooling+on+the+Copilot+SDK;Token+economics%2C+FinOps+%26+cloud+compete+strategy;Azure+%7C+Kubernetes+%7C+DevOps+%7C+Generative+AI" alt="What I do" />
@@ -40,6 +40,14 @@ open_to:   [ Developer tooling, applied GenAI, IoT & green tech collaborations ]
 
 <div align="center">
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/AkashAi7/SRE-Agent-Recipes"><img src="assets/repo-SRE-Agent-Recipes.svg" alt="SRE-Agent-Recipes — Azure SRE Agent labs for VMs, AKS and App Service" width="100%" /></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/AkashAi7/anti-ai-slop"><img src="assets/repo-anti-ai-slop.svg" alt="anti-ai-slop — hands-on GitHub Copilot labs for slash commands and agent skills" width="100%" /></a>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/AkashAi7/stenographer-mode"><img src="assets/repo-stenographer-mode.svg" alt="stenographer-mode" width="100%" /></a>
@@ -122,6 +130,8 @@ open_to:   [ Developer tooling, applied GenAI, IoT & green tech collaborations ]
 
 | Project | What it does |
 | :--- | :--- |
+| **[SRE-Agent-Recipes](https://github.com/AkashAi7/SRE-Agent-Recipes)** | Deploy a sample app on a VM, AKS or App Service, trigger an alert and watch Azure SRE Agent investigate |
+| **[anti-ai-slop](https://github.com/AkashAi7/anti-ai-slop)** | Fix broken code with Copilot slash commands, Spec Kit and agent skills, then verify each fix against an independent check |
 | **[github-copilot-labs](https://github.com/AkashAi7/github-copilot-labs)** | Self-paced labs across Spring Boot, React, Python, .NET, modernisation and Figma MCP |
 | **[azure-devops-acr-aks-workshop](https://github.com/AkashAi7/azure-devops-acr-aks-workshop)** | Participant-ready Azure Pipelines workshop: Node.js tests → ACR image builds → AKS deploys |
 | **[Azure-DevOps-X-AKS](https://github.com/AkashAi7/Azure-DevOps-X-AKS)** | End-to-end agentic DevOps workshop, Azure DevOps to AKS |
@@ -195,14 +205,6 @@ open_to:   [ Developer tooling, applied GenAI, IoT & green tech collaborations ]
 <br/><br/>
 
 <img width="49%" src="https://streak-stats.demolab.com?user=AkashAi7&theme=tokyonight&hide_border=true&background=0D1117&ring=1F6FEB&fire=8957E6&currStreakLabel=1F6FEB&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak" />
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://images.wallpapersden.com/image/download/iceberg-minimalist_a2pnaGmUmZqaraWkpJRsa21lrWloZ2U.jpg" alt="Minimalist iceberg illustration" width="100%" />
 
 </div>
 
